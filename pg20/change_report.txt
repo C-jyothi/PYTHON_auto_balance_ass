@@ -1,0 +1,14 @@
+
+URL: https://books.toscrape.com/
+Status: First Record
+Old Content: No previous content
+New Content: All products
+Change Time: 
+--------------------------
+
+URL: https://books.toscrape.com/
+Status: Unchanged
+Old Content: All products
+New Content: All products
+Change Time: 
+--------------------------
