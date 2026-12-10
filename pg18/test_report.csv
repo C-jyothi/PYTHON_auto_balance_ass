@@ -1,0 +1,6 @@
+Test Case,Expected,Actual,Result
+Valid registration,PASS,PASS,PASS
+Invalid email,FAIL,PASS,FAIL
+Empty email,FAIL,PASS,FAIL
+Short password,FAIL,PASS,FAIL
+Invalid phone,FAIL,PASS,FAIL
